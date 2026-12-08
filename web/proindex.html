@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <style>
+        #heading{
+            text-align: center;
+        }
+        
+    </style>
+</head>
+
+<body bgcolor="lightblue">
+    <div id="heading">
+        <h1>Student Regitrtion Form</h1>
+        <p>text...............</p>
+    </div>
+        <form action="" method="post">
+            <label for="myname">First Name</label>
+            <input 
+                type="text"
+                id="myname"
+                name="fname"
+                placeholder="enter name"
+                minlength="2"
+                maxlength="15"
+                autofocus
+            /> <br>
+              <label for="myname">Last Name</label>
+            <input 
+                type="text"
+                id="myname"
+                name="fname"
+                placeholder="enter name"
+                minlength="2"
+                maxlength="15"
+                
+            /> <br>
+            <label for="age">Age</label>
+            <input type="number"
+             name="Age"
+             min="10"
+             max="50"
+             step="5"
+            id="age"
+            /> <br>
+            <label>Province</label>
+           <select name="Province" >
+                <option value="Herat">Herat</option>
+                <option value="Kabul" selected> Kabul</option> 
+                <option value="Mazar" disabled>Mazar</option>
+           </select> <br>
+          
+               <label>Comment</label>
+               <textarea
+                    rows="10"
+                    cols="30"
+                    maxlength="10"
+               ></textarea>
+                <input type="submit">
+        </form>
+     
+</body>
+</html>
